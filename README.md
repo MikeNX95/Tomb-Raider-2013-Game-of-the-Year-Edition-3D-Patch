@@ -2,7 +2,8 @@
 
 A stereoscopic 3D patch for **Tomb Raider (2013) Game of the Year Edition** that intercepts the game's internal Side-by-Side (SBS) 3D output and adds native support for a wide range of 3D display formats, alongside full DLSS compatibility.
 
-![Tomb Raider 2013 Stereoscopic 3D Preview](<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/2f647c47-57c2-47d1-bf3e-5f27561ab0d3" />
+![Tomb Raider 2013 Stereoscopic 3D Preview](<img width="896" height="1200" alt="Gemini_Generated_Image_jht700jht700jht7" src="https://github.com/user-attachments/assets/1b56974f-0b84-4388-8148-9266628dbbf0" />
+
 )
 
 ## ✨ Features
