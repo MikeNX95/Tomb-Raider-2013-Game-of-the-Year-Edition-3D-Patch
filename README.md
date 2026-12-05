@@ -2,7 +2,8 @@
 
 A stereoscopic 3D patch for **Tomb Raider (2013) Game of the Year Edition** that intercepts the game's internal Side-by-Side (SBS) 3D output and adds native support for a wide range of 3D display formats, alongside full DLSS compatibility.
 
-![Tomb Raider 2013 Stereoscopic 3D Preview](./assets/gameplay-3d-preview.png)
+![Tomb Raider 2013 Stereoscopic 3D Preview](<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/2f647c47-57c2-47d1-bf3e-5f27561ab0d3" />
+)
 
 ## ✨ Features
 
@@ -12,7 +13,6 @@ A stereoscopic 3D patch for **Tomb Raider (2013) Game of the Year Edition** that
   - **Interlaced:** `interlaced`, `interlaced_reversed`
   - **Checkerboard:** `checkerboard`, `checkerboard_reversed`
   - **LeiaSR:** Native hardware support
-- **DLSS Compatibility:** Works alongside DLSS without breaking 3D output formatting.
 - **In-Game Overlay:** Adjust stereoscopic 3D settings and output modes on the fly using the built-in menu.
 
 ![In-Game 3D Overlay Menu](./assets/overlay-menu.png)
