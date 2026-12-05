@@ -15,16 +15,12 @@ A stereoscopic 3D patch for **Tomb Raider (2013) Game of the Year Edition** that
   - **LeiaSR:** Native hardware support
 - **In-Game Overlay:** Adjust stereoscopic 3D settings and output modes on the fly using the built-in menu.
 
-![In-Game 3D Overlay Menu](./assets/overlay-menu.png)
+<img width="2009" height="1599" alt="image" src="https://github.com/user-attachments/assets/97fc38aa-8ab5-44b4-8bc3-38155bac7953" />
+
 
 ## 📦 Installation
 
 1. Download and extract the latest release archive.
 2. Copy all extracted files directly into your main game installation directory (next to `TombRaider.exe` / `game.exe`).
-3. *(Optional — LeiaSR Displays Only)* Copy `leiasr_shim.dll` into the same directory next to `game.exe`, then select output mode **7**.
+3. *(Optional — LeiaSR Displays Only)* Copy `Stereo3D_LeiaSR.exe` into the same directory next to `game.exe`, then select output mode **7**.
 4. Launch the game and press **`Insert`** on your keyboard to open the overlay menu.
-
-## 🖼️ Screenshots
-
-| Gameplay & Depth | Overlay Controls |
-
